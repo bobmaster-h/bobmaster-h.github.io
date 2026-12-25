@@ -2,10 +2,35 @@
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>王五 · 生日快乐</title>
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:"Microsoft YaHei",system-ui,sans-serif;background:radial-gradient(ellipse at 20% 10%,#914f9d,transparent 48%),radial-gradient(ellipse at 85% 85%,#a43e78,transparent 45%),linear-gradient(145deg,#24163f,#442653 55%,#211d45);overflow-x:hidden}#sky,#fire{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}#sky{z-index:0}#fire{z-index:3}main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:24px 16px}.card{width:min(560px,100%);text-align:center;padding:32px 22px 30px;border:1px solid #ffffff50;border-radius:30px;background:linear-gradient(145deg,#ffffff22,#ffffff0b);box-shadow:0 24px 80px #140c343d,inset 0 1px 0 #ffffff55;backdrop-filter:blur(14px)}.tag{font-size:11px;letter-spacing:4px;color:#ffe0f1}h1{font-size:clamp(36px,9vw,60px);margin:12px 0 2px;line-height:1.2;background:linear-gradient(90deg,#fff,#ffb5d7,#fff1bc,#fff);background-size:250%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 5s linear infinite}h2{font-size:clamp(25px,6vw,38px);margin:4px 0;color:#ffe5f2;letter-spacing:4px}.sub{font-size:14px;color:#f5d6ed;margin:12px 0 20px}.cake{position:relative;width:180px;height:150px;margin:16px auto 22px;filter:drop-shadow(0 8px 12px #30183f66)}.plate{position:absolute;bottom:4px;left:3px;width:174px;height:18px;background:linear-gradient(#fff,#e3b6d4);border-radius:50%}.base{position:absolute;bottom:14px;left:18px;width:144px;height:62px;border-radius:12px 12px 22px 22px;background:linear-gradient(90deg,#d66c9c,#f69dc2 40%,#c65b92);border-bottom:8px solid #bc5487}.icing{position:absolute;bottom:60px;left:18px;width:144px;height:28px;border-radius:50% 50% 12px 12px;background:#ffe3ef}.top{position:absolute;bottom:76px;left:18px;width:144px;height:22px;border-radius:50%;background:#fff1f7}.candle{position:absolute;bottom:88px;left:85px;width:10px;height:32px;border-radius:3px;background:repeating-linear-gradient(145deg,#fff 0 5px,#f582b3 5px 10px)}.flame{position:absolute;bottom:120px;left:83px;width:14px;height:23px;background:radial-gradient(ellipse at 50% 75%,#fffbd0 20%,#ffca62 55%,#ff7a55 80%);border-radius:70% 35% 65% 40%;box-shadow:0 0 20px #ffc970;animation:flicker .8s infinite alternate}.heart{position:absolute;bottom:28px;color:#fff0f5;font-size:17px}.message{line-height:1.9;color:#fff1f8;font-size:16px;max-width:400px;margin:0 auto 20px}.letter{display:none;padding:16px;margin:14px 0 20px;border-radius:16px;background:#ffffff15;border:1px solid #ffffff30;line-height:1.9}.letter.open{display:block;animation:appear .6s ease}.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}button{cursor:pointer;border:0;border-radius:30px;padding:13px 21px;font-size:15px;font-weight:600;color:#5a2851;background:linear-gradient(110deg,#ffd1e5,#f9b3d5);box-shadow:0 5px 20px #e38ab433;transition:transform .2s}button:hover{transform:translateY(-2px)}button.secondary{background:#ffffff1c;color:#fff;border:1px solid #ffffff55}button:focus-visible{outline:3px solid #fff;outline-offset:3px}footer{margin-top:22px;color:#e6c9e3;font-size:12px;letter-spacing:2px}@keyframes shine{to{background-position:250%}}@keyframes flicker{to{transform:scale(.85,1.1) rotate(5deg)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+.scene{width:min(360px,100%);margin:4px auto 12px;filter:drop-shadow(0 5px 14px #e5a0d52b)}.scene svg{display:block;width:100%;height:auto}.flame-art{transform-origin:220px 61px;animation:flicker .8s infinite alternate}
 </style></head><body>
 <canvas id="sky" aria-hidden="true"></canvas><canvas id="fire" aria-hidden="true"></canvas>
 <main><section class="card"><div class="tag">HAPPY BIRTHDAY</div><h1>王五</h1><h2>生日快乐</h2><p class="sub">✦ 今天是属于你的特别日子 ✦</p>
-<div class="cake" role="img" aria-label="点着蜡烛的生日蛋糕"><div class="plate"></div><div class="base"></div><div class="icing"></div><div class="top"></div><div class="candle"></div><div class="flame"></div><span class="heart" style="left:45px">♥</span><span class="heart" style="left:82px">♥</span><span class="heart" style="left:119px">♥</span></div>
+<div class="scene" role="img" aria-label="梦幻星空下的粉色生日蛋糕插画">
+<svg viewBox="0 0 440 230" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="cake" x2="0" y2="1"><stop stop-color="#ffb9d5"/><stop offset="1" stop-color="#c75b99"/></linearGradient>
+<linearGradient id="frost" x2="0" y2="1"><stop stop-color="#fff5fb"/><stop offset="1" stop-color="#f7b9d8"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffe6ac" stop-opacity=".8"/><stop offset="1" stop-color="#ffe6ac" stop-opacity="0"/></radialGradient>
+<filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="220" cy="204" rx="126" ry="13" fill="#190e38" opacity=".35" filter="url(#shadow)"/>
+<g fill="#ffe6a7"><path d="M54 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M363 48l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M91 111l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M345 139l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+<g fill="#f8b7d5" opacity=".85"><path d="M95 65c-12-13-22 4 0 17 22-13 12-30 0-17z"/><path d="M343 87c-9-10-17 3 0 13 17-10 9-23 0-13z"/></g>
+<ellipse cx="220" cy="191" rx="111" ry="15" fill="#e4b8d9"/><ellipse cx="220" cy="187" rx="111" ry="13" fill="#fff1fa"/>
+<path d="M132 127h176v48c0 15-39 23-88 23s-88-8-88-23z" fill="url(#cake)"/>
+<path d="M132 150c25 12 56 16 88 16s63-4 88-16v8c-25 12-56 16-88 16s-63-4-88-16z" fill="#ffe0eb" opacity=".7"/>
+<path d="M132 127c0-16 39-27 88-27s88 11 88 27v10c-3 9-14 9-20 0-5 18-20 18-26 4-7 16-22 17-29 3-8 15-22 15-29 0-8 12-20 10-27-2-9 11-22 7-27-4-8 8-15 5-18-1z" fill="url(#frost)"/>
+<ellipse cx="220" cy="126" rx="88" ry="25" fill="#fff0f7"/>
+<g fill="#ed8db9"><circle cx="155" cy="122" r="4"/><circle cx="177" cy="112" r="4"/><circle cx="264" cy="113" r="4"/><circle cx="285" cy="125" r="4"/><circle cx="187" cy="139" r="4"/><circle cx="254" cy="140" r="4"/></g>
+<g fill="#f5a0c5"><path d="M161 106q-11-15-19 0 8 11 19 0"/><path d="M299 112q-10-15-18 0 8 11 18 0"/></g>
+<rect x="213" y="64" width="14" height="57" rx="4" fill="#f48bb9"/>
+<path d="M214 76l12-8m-12 20 12-8m-12 20 12-8m-12 20 12-8" stroke="#fff1f7" stroke-width="4"/>
+<circle cx="220" cy="51" r="33" fill="url(#glow)"/>
+<path class="flame-art" d="M220 27c-2 13-13 17-10 27 2 10 17 11 20 0 2-9-6-15-10-27z" fill="#ffd277"/>
+<path d="M220 41c-1 7-6 10-4 15 2 5 9 5 10 0 1-5-4-9-6-15z" fill="#fff9d5"/>
+<g fill="#fff1f8" opacity=".85"><path d="M171 178l4 4 4-4-4-4z"/><path d="M217 184l4 4 4-4-4-4z"/><path d="M264 178l4 4 4-4-4-4z"/></g>
+</svg></div>
 <p class="message">愿你的每一天都被温柔与快乐包围，<br>愿所有美好的愿望都能如期而至。</p>
 <div class="letter" id="letter"><strong>致我最珍贵的王五：</strong><br>生日快乐！谢谢你出现在我的生活里。新的一岁，希望你平安健康，笑口常开，做自己喜欢的事。愿我们一起创造更多美好的回忆。💗</div>
 <div class="buttons"><button id="open" aria-expanded="false" aria-controls="letter">💌 打开生日祝福</button><button class="secondary" id="burst">🎆 放烟花</button></div>
