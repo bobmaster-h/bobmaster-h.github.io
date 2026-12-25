@@ -1,89 +1,22 @@
-<!DOCTYPE html><html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0e0e16">
-    <title>Lemon Video</title><style>
-    * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-        font-family: -apple-system, BlinkMacSystemFont,
-                     "PingFang SC", sans-serif;
-    }
-
-    body {
-        min-height: 100vh;
-        background: linear-gradient(180deg, #0e0e16, #1c1c2e);
-        color: #fff;
-    }
-
-    .section {
-        margin: 16px;
-        background: rgba(255, 255, 255, 0.08);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        border-radius: 18px;
-        overflow: hidden;
-    }
-
-    .item {
-        display: flex;
-        align-items: center;
-        padding: 14px 16px;
-        color: #fff;
-        text-decoration: none;
-    }
-
-    .icon {
-        width: 36px;
-        height: 36px;
-        border-radius: 10px;
-        background: linear-gradient(135deg, #6b6bff, #5efcff);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-right: 14px;
-        font-size: 18px;
-        color: #000;
-    }
-
-    .text {
-        flex: 1;
-    }
-
-    .title {
-        font-size: 16px;
-    }
-
-    .desc {
-        font-size: 12px;
-        color: #c8cbff;
-        margin-top: 4px;
-    }
-
-    .arrow {
-        font-size: 22px;
-        color: #8b8fff;
-    }
-
-    .item:active {
-        background: rgba(255, 255, 255, 0.08);
-    }
-</style>
-
-</head><body><div class="section">
-    <a class="item" href="player.html">
-        <div class="icon">▶</div>
-
-        <div class="text">
-            <div class="title">黄色小电影</div>
-            <div class="desc">打开视频播放页面</div>
-        </div>
-
-        <div class="arrow">›</div>
-    </a>
-</div>
-
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>王五 · 生日快乐</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:"Microsoft YaHei",system-ui,sans-serif;background:radial-gradient(ellipse at 20% 10%,#914f9d,transparent 48%),radial-gradient(ellipse at 85% 85%,#a43e78,transparent 45%),linear-gradient(145deg,#24163f,#442653 55%,#211d45);overflow-x:hidden}#sky,#fire{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}#sky{z-index:0}#fire{z-index:3}main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:24px 16px}.card{width:min(560px,100%);text-align:center;padding:32px 22px 30px;border:1px solid #ffffff50;border-radius:30px;background:linear-gradient(145deg,#ffffff22,#ffffff0b);box-shadow:0 24px 80px #140c343d,inset 0 1px 0 #ffffff55;backdrop-filter:blur(14px)}.tag{font-size:11px;letter-spacing:4px;color:#ffe0f1}h1{font-size:clamp(36px,9vw,60px);margin:12px 0 2px;line-height:1.2;background:linear-gradient(90deg,#fff,#ffb5d7,#fff1bc,#fff);background-size:250%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 5s linear infinite}h2{font-size:clamp(25px,6vw,38px);margin:4px 0;color:#ffe5f2;letter-spacing:4px}.sub{font-size:14px;color:#f5d6ed;margin:12px 0 20px}.cake{position:relative;width:180px;height:150px;margin:16px auto 22px;filter:drop-shadow(0 8px 12px #30183f66)}.plate{position:absolute;bottom:4px;left:3px;width:174px;height:18px;background:linear-gradient(#fff,#e3b6d4);border-radius:50%}.base{position:absolute;bottom:14px;left:18px;width:144px;height:62px;border-radius:12px 12px 22px 22px;background:linear-gradient(90deg,#d66c9c,#f69dc2 40%,#c65b92);border-bottom:8px solid #bc5487}.icing{position:absolute;bottom:60px;left:18px;width:144px;height:28px;border-radius:50% 50% 12px 12px;background:#ffe3ef}.top{position:absolute;bottom:76px;left:18px;width:144px;height:22px;border-radius:50%;background:#fff1f7}.candle{position:absolute;bottom:88px;left:85px;width:10px;height:32px;border-radius:3px;background:repeating-linear-gradient(145deg,#fff 0 5px,#f582b3 5px 10px)}.flame{position:absolute;bottom:120px;left:83px;width:14px;height:23px;background:radial-gradient(ellipse at 50% 75%,#fffbd0 20%,#ffca62 55%,#ff7a55 80%);border-radius:70% 35% 65% 40%;box-shadow:0 0 20px #ffc970;animation:flicker .8s infinite alternate}.heart{position:absolute;bottom:28px;color:#fff0f5;font-size:17px}.message{line-height:1.9;color:#fff1f8;font-size:16px;max-width:400px;margin:0 auto 20px}.letter{display:none;padding:16px;margin:14px 0 20px;border-radius:16px;background:#ffffff15;border:1px solid #ffffff30;line-height:1.9}.letter.open{display:block;animation:appear .6s ease}.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}button{cursor:pointer;border:0;border-radius:30px;padding:13px 21px;font-size:15px;font-weight:600;color:#5a2851;background:linear-gradient(110deg,#ffd1e5,#f9b3d5);box-shadow:0 5px 20px #e38ab433;transition:transform .2s}button:hover{transform:translateY(-2px)}button.secondary{background:#ffffff1c;color:#fff;border:1px solid #ffffff55}button:focus-visible{outline:3px solid #fff;outline-offset:3px}footer{margin-top:22px;color:#e6c9e3;font-size:12px;letter-spacing:2px}@keyframes shine{to{background-position:250%}}@keyframes flicker{to{transform:scale(.85,1.1) rotate(5deg)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="fire" aria-hidden="true"></canvas>
+<main><section class="card"><div class="tag">HAPPY BIRTHDAY</div><h1>王五</h1><h2>生日快乐</h2><p class="sub">✦ 今天是属于你的特别日子 ✦</p>
+<div class="cake" role="img" aria-label="点着蜡烛的生日蛋糕"><div class="plate"></div><div class="base"></div><div class="icing"></div><div class="top"></div><div class="candle"></div><div class="flame"></div><span class="heart" style="left:45px">♥</span><span class="heart" style="left:82px">♥</span><span class="heart" style="left:119px">♥</span></div>
+<p class="message">愿你的每一天都被温柔与快乐包围，<br>愿所有美好的愿望都能如期而至。</p>
+<div class="letter" id="letter"><strong>致我最珍贵的王五：</strong><br>生日快乐！谢谢你出现在我的生活里。新的一岁，希望你平安健康，笑口常开，做自己喜欢的事。愿我们一起创造更多美好的回忆。💗</div>
+<div class="buttons"><button id="open" aria-expanded="false" aria-controls="letter">💌 打开生日祝福</button><button class="secondary" id="burst">🎆 放烟花</button></div>
+<footer>FOR WANG WU · WITH LOVE</footer></section></main>
+<script>
+const sky=document.getElementById('sky'),fire=document.getElementById('fire'),s=sky.getContext('2d'),f=fire.getContext('2d');let W,H,stars=[],sparks=[],last=0;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function resize(){W=innerWidth;H=innerHeight;for(const c of [sky,fire]){c.width=W;c.height=H}stars=Array.from({length:Math.min(140,Math.floor(W*H/6500))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,p:Math.random()*6.28}));}
+addEventListener('resize',resize);resize();
+function burst(){if(reduce)return;const x=W*(.15+Math.random()*.7),y=H*(.12+Math.random()*.45),h=Math.random()*360;for(let i=0;i<75;i++){let a=Math.random()*Math.PI*2,v=1.5+Math.random()*4;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:1,h:h+Math.random()*35})}}
+function frame(t){const dt=Math.min(2,(t-last)/16.67||1);last=t;s.clearRect(0,0,W,H);for(const q of stars){s.globalAlpha=reduce?.65:.45+.4*Math.sin(t/900+q.p);s.fillStyle='#fff2fa';s.beginPath();s.arc(q.x,q.y,q.r,0,Math.PI*2);s.fill()}s.globalAlpha=1;f.clearRect(0,0,W,H);sparks=sparks.filter(q=>q.life>0);for(const q of sparks){q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy+=.035*dt;q.life-=.013*dt;f.globalAlpha=Math.max(0,q.life);f.fillStyle=`hsl(${q.h} 90% 75%)`;f.beginPath();f.arc(q.x,q.y,2.2,0,Math.PI*2);f.fill()}f.globalAlpha=1;if(!reduce)requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+document.getElementById('open').onclick=function(){const l=document.getElementById('letter'),on=l.classList.toggle('open');this.setAttribute('aria-expanded',on);this.textContent=on?'💗 收起祝福':'💌 打开生日祝福';if(on)burst()};
+document.getElementById('burst').onclick=()=>{burst();setTimeout(burst,220);setTimeout(burst,440)};
+</script></body></html>
